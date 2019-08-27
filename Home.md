@@ -676,7 +676,7 @@ IOTD 服务端发起的请求举例：
     "model": "IOTD 001",
     "cmd": "get /dev/history",
     "seq": 12340,
-    "tstamp":1514191772
+    "tstamp":1514191772,
     "data": {
         "_devid" : "modebusrtu-01",
         "since":   "2018-10-23 12:30:30",
@@ -702,7 +702,7 @@ IOTD 服务端发起的请求举例：
     "model": "IOTD 001",
     "cmd": "set /sys/external",
     "seq": 12340,
-    "tstamp":1514191772
+    "tstamp":1514191772,
     "data": {
           "historydays":    "90",
           "postgresql_dns": "postgres://postgres:P@ssw0rd@211.159.217.108:port/database"
@@ -723,7 +723,7 @@ IOTD 服务端发起的请求举例：
     "model": "IOTD 001",
     "cmd": "add /sys/schedule",
     "seq": 12340,
-    "tstamp":1514191772
+    "tstamp":1514191772,
     "data": {
            "_devid": "lxzfl-dn15-01",
            "2019-04-16 10:20 *":{"关阀":""},
@@ -757,7 +757,7 @@ IOTD 服务端发起的请求举例：
     "model": "IOTD 001",
     "cmd": "del /sys/schedule",
     "seq": 12340,
-    "tstamp":1514191772
+    "tstamp":1514191772,
     "data": {
        "devid": "lxzfl-dn15-01"
     }
@@ -775,7 +775,7 @@ IOTD 服务端发起的请求举例：
     "model": "IOTD 001",
     "cmd": "list /sys/schedule",
     "seq": 12340,
-    "tstamp":1514191772
+    "tstamp":1514191772,
 }
 ```
         解释:
