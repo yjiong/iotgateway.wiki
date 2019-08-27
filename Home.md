@@ -144,10 +144,9 @@ IOTD 服务端发起的请求举例：
         "proto": "MQTT/3.1.1",
         "mqtt_svr_ip": "mqtt服务地址", 
         "mqtt_svr_port": "mqtt服务 端口", 
-        "mqtt_topic": "mqtt接收topic,比如things", 
-        "mqtt_usr": "mqtt登录用户名",
-        "mqtt_pwd": "mqtt登录密码", 
-        "mqtt_will": "1",
+        "mqtt_svr_name": "mqtt接收topic,比如things", 
+        "mqtt_svr_usr": "mqtt登录用户名",
+        "mqtt_svr_pwd": "mqtt登录密码", 
 
         "interval": "10",
         "keepalive": "60"
@@ -178,10 +177,9 @@ IOTD 服务端发起的请求举例：
 
         "mqtt_svr_ip": "mqtt服务地址", 
         "mqtt_svr_port": "mqtt服务 端口", 
-        "mqtt_topic": "mqtt接收topic,比如things", 
-        "mqtt_usr": "mqtt登录用户名",
-        "mqtt_pwd": "mqtt登录密码", 
-        "mqtt_will": "1",
+        "mqtt_svr_name": "mqtt接收topic,比如things", 
+        "mqtt_svr_usr": "mqtt登录用户名",
+        "mqtt_svr_pwd": "mqtt登录密码", 
 
         "keepalive": 60  // 可选项
     }
