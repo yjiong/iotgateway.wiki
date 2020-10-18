@@ -422,6 +422,8 @@ IOTD 服务端的请求举例：
             "Parity":"N",
             "StopBits" :1
              },
+        "read_interval":  "设备的读取时间最小间隔时间,该字段可选,缺省为sys/interval的值",
+	"store_interval": "设备值存储的间隔时间,该字段可选,缺省为300",
         "type":"RSBAS"
     }
 }
@@ -710,7 +712,8 @@ IOTD 服务端发起的请求举例：
         解释:
         扩展参数一般不需要设置,特殊情况下使用.
         "historydays":    "可保存历史记录的时间跨度,默认为100天",
-		"postgresql_dns": "数据库服务地址 e.g.,postgres://user:password@hostname:port/database"
+	"postgresql_dns": "数据库服务地址 e.g.,postgres://user:password@hostname:port/database"
+        注:若未安装postgresql数据库,网关会自动切换成sqlite3数据库来存储本地数据.
 
 ### 17. 添加计划控制命令 add /sys/schedule:
         发送的消息命令如下:
@@ -799,7 +802,7 @@ IOTD 服务端发起的请求举例：
 
 ### 21. 定时上报网关设备的当前值命令 "push /dev/vars"
 
-如果开启了定时上报，网关会定时推送下面的消息:
+如果开启了定时上报，网关会定时推送具体设备的值消息:
 
 ```json
 {
@@ -812,8 +815,8 @@ IOTD 服务端发起的请求举例：
     "ctag": "127",
      "data": {
         "devid": "test-dev",
-        "设置数": 0,
-        "递增数": 74
+        "value_1": 0,
+        "value_2": 74
     }
 }
 ```
