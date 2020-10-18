@@ -637,15 +637,7 @@ IOTD 服务端发起的请求举例：
     "seq": 12340,
     "tstamp": 1511316809,
     "data":{
-        // 数据体部分的编码类型，是一个可选项，
-        // 可根据 `enctype` 判断是否有编码，值为：
-        //      plain: 无编码，
-        //      gzip:　GNU zip 编码
-        //      compress: 用 Unix 的文件压缩程序压缩
-        //      deflate:　用 zlib 的格式压缩
-        // 如果缺失，则默认值为 "plain"。
-        //"enctype": "gzip",
-        "url": "http://xxx.xxx.xxx/firmware"
+        "url":"http://47.111.238.126/iotgw/iotgw_版本号.tgz"//或者通过mqtt服务来升级"topic":"gw-firmware"
     }
 }
 ```
